@@ -749,3 +749,51 @@ body:has(.home-main) .footer__inner {
     padding-left: 0;
   }
 }
+/* Contact bar refinement */
+
+.contact-bar__inner {
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.contact-item + .contact-item {
+  border-left: none;
+  padding-left: 0;
+}
+
+/* Email first */
+.contact-item:nth-child(2) {
+  order: 1;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* LinkedIn next to email */
+.contact-item:nth-child(3) {
+  order: 2;
+}
+
+/* Postal address last */
+.contact-item:nth-child(1) {
+  order: 3;
+  border-left: 1px solid var(--rule);
+  padding-left: 1.5rem;
+  font-size: .85rem;
+  color: var(--muted);
+}
+
+.contact-item:nth-child(2) .contact-icon {
+  color: var(--accent-ink);
+}
+
+@media (max-width: 900px) {
+  .contact-bar__inner {
+    align-items: center;
+    gap: .8rem;
+  }
+
+  .contact-item:nth-child(1) {
+    border-left: none;
+    padding-left: 0;
+  }
+}
