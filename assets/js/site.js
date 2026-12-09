@@ -132,7 +132,7 @@
   var supported = !!(main && window.history && history.pushState && window.fetch && window.DOMParser);
   if (!supported) return;
 
-  var PAGES = ['/', '/research/', '/teaching/', '/cv/'];
+  var PAGES = [];
   var inFlight = null;
 
   function isInternalPage(url) {
